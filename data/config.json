@@ -1,0 +1,32 @@
+{
+  "country": "India",
+  "topics": [
+    "RBI monetary policy",
+    "trade deficit"
+  ],
+  "competitors": [
+    "Reliance Industries",
+    "Adani Group"
+  ],
+  "sources": [
+    {
+      "name": "Moneycontrol Economy",
+      "type": "rss",
+      "url": "https://www.moneycontrol.com/rss/economy.xml"
+    },
+    {
+      "name": "Economic Times Economy",
+      "type": "rss",
+      "url": "https://economictimes.indiatimes.com/rssfeeds/1373380680.cms"
+    }
+  ],
+  "filters": {
+    "maxAgeHours": 72,
+    "minRelevanceScore": 1,
+    "blockedKeywords": [
+      "horoscope",
+      "sponsored",
+      "advertisement"
+    ]
+  }
+}

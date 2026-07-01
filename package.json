@@ -1,0 +1,19 @@
+{
+  "name": "econ-news-agent",
+  "version": "1.0.0",
+  "description": "AI-assisted news monitoring agent for country economics (topics, sources, competitors)",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "econ-news": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js run",
+    "serve": "node src/server.js",
+    "config": "node src/index.js config list"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "rss-parser": "^3.13.0"
+  }
+}
